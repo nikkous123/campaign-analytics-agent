@@ -11,6 +11,46 @@ Ask questions about advertising campaigns in plain English, compare campaign per
 | Campaign metrics and comparison | Review spend, views, clicks, conversions, conversion rate, and cost per conversion across campaigns. |
 | Trends and forecasting | Plot daily or weekly views, clicks, or conversions and compare forecasting methods when there is enough history. |
 
+## Streamlit interface
+
+![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
+
+<details>
+<summary>Suggested questions</summary>
+
+Pick a starter prompt or enter your own question in the chat.
+
+![Suggested questions in the Streamlit app](docs/screenshots/suggested-questions.png)
+
+</details>
+
+<details>
+<summary>Campaign comparison</summary>
+
+The chart shows conversion counts for all five campaigns. The dashed marker is the average of 5.2 conversions per campaign.
+
+![Campaign comparison in the Streamlit app](docs/screenshots/campaign-comparison.png)
+
+</details>
+
+<details>
+<summary>Time series and forecasting</summary>
+
+Weekly views across all campaigns, with a moving average, a linear trend, and a dashed damped-trend forecast.
+
+![Time series and forecasting in the Streamlit app](docs/screenshots/forecast.png)
+
+</details>
+
+<details>
+<summary>Campaign analyses</summary>
+
+Choose a campaign and an analysis topic such as budget efficiency, ad format, audience age, location, or conversion performance.
+
+![Campaign analyses in the Streamlit app](docs/screenshots/campaign-analysis.png)
+
+</details>
+
 ## Run locally
 
 Install Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Open a terminal in the repository root and install the locked dependencies.
