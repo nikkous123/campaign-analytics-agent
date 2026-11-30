@@ -34,11 +34,7 @@ For example, the app can follow the links from Summer Sale to its ads and count 
 
 ![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
 
-### Manage chats
-
-Use the pencil icon to **rename** a chat and the trash icon to **delete** it. Select **+ New chat** to start a separate conversation.
-
-![Chats sidebar with rename, delete, and new chat controls](docs/screenshots/chat-controls.png)
+### Tool screenshots
 
 Click any example below to expand it and view its screenshot.
 
