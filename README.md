@@ -94,24 +94,12 @@ For the terminal interface, run `uv run python agent.py` from the same directory
 
 ## Streamlit example
 
-The main workspace has a chat input and four tool buttons. Open **Campaign comparison** to compare campaigns directly from the SQLite data.
-
-1. Select **Summer Sale** and **Back to School**.
-2. Set **Metric to chart** to **Conversion rate**.
-3. Use the table to check the counts behind each rate.
-
-| Metric | Summer Sale | Back to School |
-| --- | ---: | ---: |
-| Clicks | 25 | 23 |
-| Conversions | 4 | 5 |
-| Conversion rate | 16.00% | 21.74% |
-| Cost per conversion | $469.19 | $291.77 |
+Open **Campaign comparison** and select **Summer Sale** and **Back to School**. The app displays their metrics side by side and lets you choose which metric to chart.
 
 ![Streamlit comparison of Summer Sale and Back to School](docs/screenshots/two-campaign-comparison.png)
 
-*The screenshot shows the Conversions chart. Select **Conversion rate** to see the percentage comparison and its all-campaign reference.*
-
-Back to School recorded one more conversion on two fewer clicks. The chart also shows the **22.22%** all-campaign reference, calculated from **26 conversions and 117 clicks**.
+- **Conversions.** Back to School recorded 5 conversions on 23 clicks, compared with Summer Sale’s 4 on 25 clicks.
+- **Conversion rate.** Switch **Metric to chart** from **Conversions** to **Conversion rate** to compare both campaigns with the **22.22%** all-campaign reference.
 
 ## Try a conversation
 
