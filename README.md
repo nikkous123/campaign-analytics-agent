@@ -30,6 +30,12 @@ The database has three tables. Each campaign can have multiple ads, and each ad 
 
 ![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
 
+### Manage chats
+
+Use the pencil icon to **rename** a chat and the trash icon to **delete** it. Select **+ New chat** to start a separate conversation.
+
+![Chats sidebar with rename, delete, and new chat controls](docs/screenshots/chat-controls.png)
+
 <details>
 <summary>Suggested questions</summary>
 
