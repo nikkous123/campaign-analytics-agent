@@ -29,6 +29,23 @@ uv run streamlit run app.py
 
 For the terminal interface, run `uv run python agent.py` from the same directory.
 
+## Streamlit example
+
+The main workspace has a chat input and four tool buttons. Open **Campaign comparison** to compare campaigns directly from the SQLite data.
+
+1. Select **Summer Sale** and **Back to School**.
+2. Set **Metric to chart** to **Conversion rate**.
+3. Use the table to check the counts behind each rate.
+
+| Metric | Summer Sale | Back to School |
+| --- | ---: | ---: |
+| Clicks | 25 | 23 |
+| Conversions | 4 | 5 |
+| Conversion rate | 16.00% | 21.74% |
+| Cost per conversion | $469.19 | $291.77 |
+
+Back to School recorded one more conversion on two fewer clicks. The chart also shows the **22.22%** all-campaign reference, calculated from **26 conversions and 117 clicks**.
+
 ## Try a conversation
 
 1. Ask **“Which campaign has the most clicks?”** The expected answer is **New Year Promo**, with **27 clicks**.
