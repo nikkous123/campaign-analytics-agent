@@ -1,31 +1,62 @@
 # Campaign Analytics Agent
 
-A Google ADK agent for exploring synthetic advertising campaign data. Ask questions in plain English, compare campaign KPIs, and explore trends and forecasts in Streamlit.
+Ask questions about advertising campaigns in plain English, compare campaign performance, and explore trends and forecasts in Streamlit. The project uses Google ADK, Gemini, and a bundled SQLite database with synthetic advertising data.
+
+## What you can do
+
+| Workspace | What it shows |
+| --- | --- |
+| Agent chat | Ask about clicks, conversions, spend, and campaign performance. Follow up in the same chat to refer to a previous result. |
+| Campaign analyses | Explore performance by ad format, age group, or location, and ask for recommendations based on the results. |
+| Campaign metrics and comparison | Review spend, views, clicks, conversions, conversion rate, and cost per conversion across campaigns. |
+| Trends and forecasting | Plot daily or weekly views, clicks, or conversions and compare forecasting methods when there is enough history. |
 
 ## Run locally
 
-Install Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Open a terminal in the repository root and run:
+Install Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Open a terminal in the repository root and install the locked dependencies.
 
 ```sh
-uv sync
+uv sync --locked
 ```
 
-Copy `.env.example` to `.env` and set `GOOGLE_API_KEY` to your own [Google AI Studio API key](https://aistudio.google.com/apikey). Keep `.env` local. The repository includes the synthetic SQLite database at `data/campaigns.db`.
+Copy `.env.example` to `.env` and replace the placeholder with your own [Google AI Studio API key](https://aistudio.google.com/apikey). Keep `.env` local. The bundled database at `data/campaigns.db` is ready to use.
+
+Launch the Streamlit app from the repository root.
 
 ```sh
 uv run streamlit run app.py
 ```
 
-For the terminal interface, run `uv run python agent.py` from the repository root.
+For the terminal interface, run `uv run python agent.py` from the same directory.
 
-## Try it
+## Try a conversation
 
-Ask “Which campaign has the most clicks?” The sample data should return **New Year Promo** with **27 clicks**. In the same chat, ask “What’s the conversion rate for that campaign?” The expected result is **29.63%** from 8 conversions and 27 clicks.
+1. Ask **“Which campaign has the most clicks?”** The expected answer is **New Year Promo**, with **27 clicks**.
+2. In the same chat, ask **“What’s the conversion rate for that campaign?”** The expected answer is **29.63%**, based on **8 conversions and 27 clicks**.
 
-The agent uses a read-only SQLite connection. Dedicated metrics tools aggregate ad spend separately from event counts so that an ad’s spend is counted once even when the ad has multiple events.
+## How the agent calculates metrics
 
-## Review materials
+The agent queries SQLite through a read-only connection and uses dedicated tools for recurring calculations. Campaign spend is stored at the ad level, while clicks and conversions are recorded as events. The metrics tools aggregate ad spend and event counts separately before combining them, so an ad with several events contributes its spend only once.
 
-- [Submission overview and app walkthrough](docs/Campaign_Analytics_Submission_Overview.pdf)
-- [27 example questions and expected results](docs/Campaign_Analytics_27_Questions.txt)
-- [Database schema](docs/schema.png)
+Conversion rate is conversions divided by clicks. Cost per conversion is spend divided by conversions. The database can count conversions in a specific month, but it stores spend per ad without a monthly breakdown, so monthly cost per conversion cannot be calculated from this dataset.
+
+## Database schema
+
+The database has three tables. Each campaign can have multiple ads, and each ad can have multiple events.
+
+![SQLite schema for campaigns, ads, and events](docs/schema.png)
+
+<details>
+<summary>View the campaigns, ads, and events snapshot</summary>
+
+![Campaigns, ads, and events data snapshot](docs/Campaigns%20_%20Ads%20_%20Events.png)
+
+</details>
+
+## Testing and review materials
+
+The submission includes 27 example prompts with expected results and edge cases, including follow-up questions and requests that exceed the available data.
+
+- [Submission overview and Streamlit walkthrough](docs/Campaign_Analytics_Submission_Overview.pdf)
+- [27 example questions and answer checks](docs/Campaign_Analytics_27_Questions.txt)
+- [Synthetic database generator](data/setup_database.py)
