@@ -13,9 +13,13 @@ Ask questions about advertising campaigns in plain English, compare campaign per
 | Campaign metrics and comparison | Review spend, views, clicks, conversions, conversion rate, and cost per conversion across campaigns. |
 | Trends and forecasting | Plot daily or weekly views, clicks, or conversions and compare forecasting methods when there is enough history. |
 
-## Database schema
+## Database
 
-The database has three tables. Each campaign can have multiple ads, and each ad can have multiple events.
+The app reads from a bundled SQLite database with synthetic advertising data. The `campaigns` table stores campaign names, budgets, dates, and status. Each campaign can have multiple ads in `ads`, which records each ad’s format and spend. The `events` table links views, clicks, and conversions to the ad that generated them, with a timestamp and audience age or location when available.
+
+For example, the app can follow the links from Summer Sale to its ads and count 25 clicks and 4 conversions, giving a conversion rate of 16%. To calculate campaign spend, it sums each ad’s spend once, regardless of how many events the ad generated.
+
+### Schema
 
 ![Entity-relationship diagram showing primary keys, foreign keys, and column types](docs/full-schema.png)
 
