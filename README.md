@@ -84,6 +84,10 @@ The main workspace has a chat input and four tool buttons. Open **Campaign compa
 | Conversion rate | 16.00% | 21.74% |
 | Cost per conversion | $469.19 | $291.77 |
 
+![Streamlit comparison of Summer Sale and Back to School](docs/screenshots/two-campaign-comparison.png)
+
+*The screenshot shows the Conversions chart. Select **Conversion rate** to see the percentage comparison and its all-campaign reference.*
+
 Back to School recorded one more conversion on two fewer clicks. The chart also shows the **22.22%** all-campaign reference, calculated from **26 conversions and 117 clicks**.
 
 ## Try a conversation
