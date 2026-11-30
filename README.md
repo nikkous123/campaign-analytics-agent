@@ -11,6 +11,19 @@ Ask questions about advertising campaigns in plain English, compare campaign per
 | Campaign metrics and comparison | Review spend, views, clicks, conversions, conversion rate, and cost per conversion across campaigns. |
 | Trends and forecasting | Plot daily or weekly views, clicks, or conversions and compare forecasting methods when there is enough history. |
 
+## Database schema
+
+The database has three tables. Each campaign can have multiple ads, and each ad can have multiple events.
+
+![Entity-relationship diagram showing primary keys, foreign keys, and column types](docs/full-schema.png)
+
+<details>
+<summary>View the campaigns, ads, and events snapshot</summary>
+
+![Campaigns, ads, and events data snapshot](docs/Campaigns%20_%20Ads%20_%20Events.png)
+
+</details>
+
 ## Streamlit interface
 
 ![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
@@ -100,19 +113,6 @@ Back to School recorded one more conversion on two fewer clicks. The chart also 
 The agent queries SQLite through a read-only connection and uses dedicated tools for recurring calculations. Campaign spend is stored at the ad level, while clicks and conversions are recorded as events. The metrics tools aggregate ad spend and event counts separately before combining them, so an ad with several events contributes its spend only once.
 
 Conversion rate is conversions divided by clicks. Cost per conversion is spend divided by conversions. The database can count conversions in a specific month, but it stores spend per ad without a monthly breakdown, so monthly cost per conversion cannot be calculated from this dataset.
-
-## Database schema
-
-The database has three tables. Each campaign can have multiple ads, and each ad can have multiple events.
-
-![Entity-relationship diagram showing primary keys, foreign keys, and column types](docs/full-schema.png)
-
-<details>
-<summary>View the campaigns, ads, and events snapshot</summary>
-
-![Campaigns, ads, and events data snapshot](docs/Campaigns%20_%20Ads%20_%20Events.png)
-
-</details>
 
 ## Testing and review materials
 
