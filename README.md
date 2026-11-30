@@ -44,7 +44,7 @@ Conversion rate is conversions divided by clicks. Cost per conversion is spend d
 
 The database has three tables. Each campaign can have multiple ads, and each ad can have multiple events.
 
-![SQLite schema for campaigns, ads, and events](docs/schema.png)
+![Entity-relationship diagram showing primary keys, foreign keys, and column types](docs/full-schema.png)
 
 <details>
 <summary>View the campaigns, ads, and events snapshot</summary>
