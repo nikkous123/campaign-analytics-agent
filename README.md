@@ -1,5 +1,7 @@
 # Campaign Analytics Agent
 
+**Author:** Nikolas Kousoulis
+
 Ask questions about advertising campaigns in plain English, compare campaign performance, and explore trends and forecasts in Streamlit. The project uses Google ADK, Gemini, and a bundled SQLite database with synthetic advertising data.
 
 ## What you can do
