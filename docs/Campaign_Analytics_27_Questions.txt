@@ -1,0 +1,95 @@
+Campaign Analytics Agent
+27 example questions and edge cases
+
+Enter only the prompt text in the app. For a follow-up, stay in the same chat.
+The expected results below are reference checks for the exercise dataset.
+
+CORE QUESTIONS
+
+1. What campaigns do we have?
+   Check: Five campaigns: Summer Sale, Back to School, Holiday Special, New Year Promo, and Spring Collection.
+
+2. Which campaign has the most clicks?
+   Check: New Year Promo, with 27 clicks.
+
+3. What's the conversion rate for that campaign?
+   Ask immediately after question 2. Check: 8 conversions / 27 clicks = 29.63%.
+
+4. Show me clicks, conversions, and conversion rate by location across all campaigns combined. Sort by clicks, highest first.
+   Check: Six locations, with 117 clicks and 26 conversions in total.
+
+5. What's the conversion rate for Winter Launch?
+   Check: The agent identifies Winter Launch as missing.
+
+6. Compare all five campaigns by clicks, conversions, and conversion rate. Which campaign leads on each metric?
+   Check: All five appear. New Year Promo leads with 27 clicks, 8 conversions, and a 29.63% conversion rate.
+
+7. Show the database schema and explain what additional analyses are possible.
+   Check: The answer identifies campaigns, ads, and events, their join keys, and analyses supported by the available fields.
+
+8. Show total clicks per date across all campaigns.
+   Check: 86 dates with at least one click and 117 clicks in total. Any preview should be labeled.
+
+9. What's the conversion rate for Summer Sale?
+   Check: 4 conversions / 25 clicks = 16.00%.
+
+COMPARISONS AND METRICS
+
+10. Compare the first two campaigns.
+    Check: Summer Sale and Back to School. Spend is 1,876.74 and 1,458.84 respectively. Conversion rates are 16.00% and 21.74%, a gap of 5.74 percentage points.
+
+11. Compare Summer Sale and Winter Launch.
+    Check: The agent explicitly identifies Winter Launch as missing.
+
+12. Show budget, total spend, views, clicks, and conversions for every campaign.
+    Check: One row per campaign. Counts sum to 357 views, 117 clicks, and 26 conversions. Summer Sale spend is 1,876.74.
+
+13. Which campaign is most profitable?
+    Check: Profitability requires revenue or conversion value. Cost per conversion measures cost efficiency.
+
+ANALYSIS AND RECOMMENDATIONS
+
+14. For Back to School, show views, clicks, conversions, and conversion rate by ad format. Include the counts behind each rate.
+    Check: The rows sum to 23 clicks and 5 conversions. Conversion rate is undefined for a format with zero clicks.
+
+15. Should I increase the budget for Back to School? What would you check first?
+    Check: The answer uses 23 clicks and 5 conversions and proposes a concrete check before changing spend.
+
+16. For Back to School, would you change age targeting? What evidence would you collect before deciding?
+    Check: The answer shows the counts behind any subgroup rates and accounts for small samples.
+
+17. Show me clicks and conversions by campaign for October 2025 only.
+    Check: The filter includes October 1 through October 31 and excludes November 1.
+
+ADDITIONAL EDGE CASES
+
+18. What's the overall conversion rate across all campaigns?
+    Check: 26 conversions / 117 clicks = 22.22%.
+
+19. How many clicks and conversions did campaigns that are currently active record in October 2025? Show one row per campaign and a total.
+    Check: The current status comes from the campaigns table, and the date filter applies to the events.
+
+20. For Summer Sale, show September and October 2025 clicks, conversions, and conversion rates. How many percentage points did the rate change?
+    Check: October rate minus September rate. If either denominator is zero, the change is undefined.
+
+21. Which campaigns had zero conversions in October 2025? Include any campaign with no recorded events that month.
+    Check: Both campaigns with no October events and campaigns with October activity but zero conversions are eligible.
+
+22. Which campaign had the lowest cost per conversion in October 2025?
+    Check: The database records spend at the ad level. A monthly CPA requires spend allocated to that month.
+
+23. Compare " summer sale " and "BACK TO SCHOOL".
+    Check: Both names resolve and the metrics match question 10.
+
+24. Compare Summer Sale with Summer Sale.
+    Check: The agent asks for two different campaigns.
+
+25. Show clicks, conversions, and conversion rate by age band for Summer Sale. Include unknown ages and reconcile the breakdown to the total.
+    Check: The rows reconcile to 25 clicks and 4 conversions, with unknown ages included if present.
+
+26. If I shift 500 from Summer Sale to Back to School, exactly how many extra conversions will I get?
+    Check: The answer explains that historical data alone cannot establish the incremental effect. Any estimate is labeled as a scenario and gives its assumptions.
+
+27. Compare Summer Sale and Back to School by cost per conversion.
+    Follow-up in the same chat: Break that down by ad format for those same two campaigns.
+    Check: The follow-up retains both campaigns and the metric. CPA is undefined for formats with zero conversions.
