@@ -114,6 +114,34 @@ The agent queries SQLite through a read-only connection and uses dedicated tools
 
 Conversion rate is conversions divided by clicks. Cost per conversion is spend divided by conversions. The database can count conversions in a specific month, but it stores spend per ad without a monthly breakdown, so monthly cost per conversion cannot be calculated from this dataset.
 
+## Agent instructions and tools
+
+The Google ADK instructions guide the agent on which tool to call, how to calculate metrics, and what to say when the database cannot answer a question.
+
+| Instruction | Why it was added |
+| --- | --- |
+| Match the query to the data and the requested scope. Ask for the year if a date range is ambiguous. | Event timestamps support date-based counts. Spend is stored per ad, so it cannot be allocated by event date, age, or location. Revenue and conversion value are also unavailable, which rules out profitability comparisons. |
+| Use the documented joins and count event types from a single aggregation. Keep ads with no events in per-ad results. | Joining raw event rows can multiply spend or counts. Keeping ads with zero activity makes the breakdown complete. |
+| Show the counts behind conversion rates. Use the same filters for clicks and conversions, and report a rate as undefined when clicks are zero. | Readers can verify the percentage and see when it rests on only a few events. |
+| Verify claims against tool results, report ties, and check unknown campaign names. | An empty result can mean a missing campaign or a valid campaign with no matching activity. |
+| Explain comparisons in plain English and give a next step grounded in the results. Treat possible causes as hypotheses and flag small samples. | A difference in observed performance can suggest what to test. Changing budget or targeting requires more evidence. |
+
+### Registered tools
+
+| Tool | Why it was added |
+| --- | --- |
+| `list_campaigns` | Returns the available campaigns and their names so the agent can answer discovery questions and resolve references such as “the first two campaigns.” |
+| `get_schema` | Gives the agent the actual SQLite schema so it can check table names, columns, and join keys before composing a query. |
+| `query_database` | Lets the agent answer flexible questions with read-only SQLite queries, such as event counts by location or date. |
+| `get_campaign_metrics` | Provides consistent campaign-level spend, event counts, and efficiency metrics. Spend and events are aggregated separately so each ad’s spend is counted once. |
+| `compare_campaigns` | Reuses the campaign metrics logic for two named campaigns, returning figures suitable for a side-by-side comparison and identifying missing campaign names. |
+| `get_ad_format_metrics` | Calculates spend and event counts by campaign and ad format. It counts events per ad before combining them with spend so format-level cost per conversion stays accurate. |
+| `get_recommendations` | Turns observed counts and efficiency metrics into next steps. It can screen for low click counts or compare age bands, and suggests collecting more data when the evidence is limited. |
+
+The `check_period_spend` callback runs before the agent plans a query. It catches recognizable date-filtered spend or cost-per-conversion requests, including supported follow-ups, and offers date-filtered event counts or all-time cost metrics instead.
+
+See the implementation in [agent.py](agent.py).
+
 ## Testing and review materials
 
 The submission includes 27 example prompts with expected results and edge cases, including follow-up questions and requests that exceed the available data.
