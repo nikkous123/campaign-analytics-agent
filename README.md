@@ -40,6 +40,8 @@ Use the pencil icon to **rename** a chat and the trash icon to **delete** it. Se
 
 ![Chats sidebar with rename, delete, and new chat controls](docs/screenshots/chat-controls.png)
 
+Click any example below to expand it and view its screenshot.
+
 <details>
 <summary>Suggested questions</summary>
 
