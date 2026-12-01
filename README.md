@@ -90,15 +90,6 @@ uv run streamlit run app.py
 
 (To run the original CLI-only version, open the VS Code terminal in the repository root and run `uv run python agent.py`.)
 
-## Streamlit example
-
-Open **Campaign comparison** and select **Summer Sale** and **Back to School**. The app displays their metrics side by side and lets you choose which metric to chart.
-
-![Streamlit comparison of Summer Sale and Back to School](docs/screenshots/two-campaign-comparison.png)
-
-- **Conversions.** Back to School recorded 5 conversions on 23 clicks, compared with Summer Sale’s 4 on 25 clicks.
-- **Conversion rate.** Switch **Metric to chart** from **Conversions** to **Conversion rate** to compare both campaigns with the **22.22%** all-campaign reference.
-
 ## Try a conversation
 
 1. Ask **“Which campaign has the most clicks?”** The expected answer is **New Year Promo**, with **27 clicks**.
