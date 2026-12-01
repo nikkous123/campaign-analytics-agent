@@ -90,11 +90,6 @@ uv run streamlit run app.py
 
 (To run the original CLI-only version, open the VS Code terminal in the repository root and run `uv run python agent.py`.)
 
-## Try a conversation
-
-1. Ask **“Which campaign has the most clicks?”** The expected answer is **New Year Promo**, with **27 clicks**.
-2. In the same chat, ask **“What’s the conversion rate for that campaign?”** The expected answer is **29.63%**, based on **8 conversions and 27 clicks**.
-
 ## How the agent calculates metrics
 
 The agent queries SQLite through a read-only connection and uses dedicated tools for recurring calculations. Campaign spend is stored at the ad level, while clicks and conversions are recorded as events. The metrics tools aggregate ad spend and event counts separately before combining them, so an ad with several events contributes its spend only once.
@@ -128,6 +123,11 @@ The Google ADK instructions guide the agent on which tool to call, how to calcul
 The `check_period_spend` callback runs before the agent plans a query. It catches recognizable date-filtered spend or cost-per-conversion requests, including supported follow-ups, and offers date-filtered event counts or all-time cost metrics instead.
 
 See the implementation in [agent.py](agent.py).
+
+## Try a conversation
+
+1. Ask **“Which campaign has the most clicks?”** The expected answer is **New Year Promo**, with **27 clicks**.
+2. In the same chat, ask **“What’s the conversion rate for that campaign?”** The expected answer is **29.63%**, based on **8 conversions and 27 clicks**.
 
 ## Testing and review materials
 
