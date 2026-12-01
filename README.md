@@ -72,10 +72,6 @@ Browse suggested questions, ask for a location-level test for Summer Sale, then 
 
 </details>
 
-### Workspace overview
-
-![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
-
 ## Run locally
 
 Install Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Open a terminal in the repository root and install the locked dependencies.
