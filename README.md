@@ -43,6 +43,14 @@ Add the remaining campaigns with **+**, then switch chart metrics to compare bud
 
 ---
 
+#### Get campaign recommendations
+
+Open **Campaign analyses**, select **All campaigns → Conversion performance**, then click **Ask for recommendations** to see what the agent suggests investigating based on the recorded campaign data.
+
+![Campaign recommendations demo](docs/demos/campaign-recommendations.gif)
+
+---
+
 #### Ask a question and explore follow-ups
 
 Type a question in the chat, then select a suggested follow-up under **Continue exploring**.
