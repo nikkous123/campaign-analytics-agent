@@ -89,6 +89,8 @@ Open the metrics panel to review campaign KPIs.
 
 ## Run locally
 
+On GitHub, select **Code → Download ZIP**, extract the archive, and open the folder containing `app.py` and `pyproject.toml` in VS Code or a terminal.
+
 Install Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Open a terminal in the repository root and install the locked dependencies.
 
 ```sh
