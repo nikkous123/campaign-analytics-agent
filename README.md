@@ -4,6 +4,8 @@
 
 Ask questions about advertising campaigns in plain English, compare campaign performance, and explore trends and forecasts in Streamlit. The project uses Google ADK, Gemini, and a bundled SQLite database with synthetic advertising data.
 
+**[Watch the four Streamlit tool demos](#tool-demos)**
+
 ## What you can do
 
 | Workspace | What it shows |
@@ -36,16 +38,13 @@ For example, the app can follow the links from Summer Sale to its ads and count 
 
 ### Tool demos
 
-Expand any demo to watch the corresponding workflow.
-
-<details>
-<summary>Campaign comparison</summary>
+#### Campaign comparison
 
 Add the remaining campaigns with **+**, then switch chart metrics to compare budget, total spend, views, clicks, and conversions.
 
 ![Campaign comparison demo](docs/demos/campaign-comparison.gif)
 
-</details>
+**More demos.** Expand a panel below to watch Metrics Statistics, Time series and forecasting, or Campaign analyses.
 
 <details>
 <summary>Metrics Statistics</summary>
