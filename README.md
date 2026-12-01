@@ -40,7 +40,7 @@ For example, the app can follow the links from Summer Sale to its ads and count 
 
 #### Campaign comparison
 
-Add the remaining campaigns with **+**, then switch chart metrics to compare budget, total spend, views, clicks, and conversions.
+Add the remaining campaigns with **+**, then switch chart metrics to compare budget, total spend, views, clicks, conversions, conversion rate, and cost per conversion.
 
 ![Campaign comparison demo](docs/demos/campaign-comparison.gif)
 
@@ -89,7 +89,7 @@ Launch the Streamlit app from the repository root.
 uv run streamlit run app.py
 ```
 
-For the terminal interface, run `uv run python agent.py` from the same directory.
+(To run the original CLI-only version, open the VS Code terminal in the repository root and run `uv run python agent.py`.)
 
 ## Streamlit example
 
