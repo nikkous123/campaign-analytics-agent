@@ -34,43 +34,43 @@ For example, the app can follow the links from Summer Sale to its ads and count 
 
 ![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
 
-### Tool screenshots
+### Tool demos
 
-Click any example below to expand it and view its screenshot.
-
-<details>
-<summary>Suggested questions</summary>
-
-Pick a starter prompt or enter your own question in the chat.
-
-![Suggested questions in the Streamlit app](docs/screenshots/suggested-questions.png)
-
-</details>
+Expand any demo to watch the corresponding workflow.
 
 <details>
 <summary>Campaign comparison</summary>
 
-The chart shows conversion counts for all five campaigns. The dashed marker is the average of 5.2 conversions per campaign.
+Add the remaining campaigns with **+**, then switch chart metrics to compare budget, total spend, views, clicks, and conversions.
 
-![Campaign comparison in the Streamlit app](docs/screenshots/campaign-comparison.png)
+![Campaign comparison demo](docs/demos/campaign-comparison.gif)
+
+</details>
+
+<details>
+<summary>Metrics Statistics</summary>
+
+Open the metrics panel to review campaign KPIs.
+
+![Metrics Statistics demo](docs/demos/metrics-statistics.gif)
 
 </details>
 
 <details>
 <summary>Time series and forecasting</summary>
 
-Weekly views across all campaigns, with a moving average, a linear trend, and a dashed damped-trend forecast.
+Switch Summer Sale’s weekly chart from views to clicks, then explore model fits and forecasts for all campaigns.
 
-![Time series and forecasting in the Streamlit app](docs/screenshots/forecast.png)
+![Time series and forecasting demo](docs/demos/time-series.gif)
 
 </details>
 
 <details>
 <summary>Campaign analyses</summary>
 
-Choose a campaign and an analysis topic such as budget efficiency, ad format, audience age, location, or conversion performance.
+Browse suggested questions, ask for a location-level test for Summer Sale, then run an analysis of its ad formats.
 
-![Campaign analyses in the Streamlit app](docs/screenshots/campaign-analysis.png)
+![Campaign analyses demo](docs/demos/campaign-analysis.gif)
 
 </details>
 
