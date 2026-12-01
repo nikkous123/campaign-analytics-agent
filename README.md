@@ -95,7 +95,32 @@ Install Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Open a termin
 uv sync --locked
 ```
 
-Copy `.env.example` to `.env` and replace the placeholder with your own [Google AI Studio API key](https://aistudio.google.com/apikey). Keep `.env` local. The bundled database at `data/campaigns.db` is ready to use.
+### Set up your Gemini API key
+
+1. Open [Google AI Studio → API keys](https://aistudio.google.com/apikey) and sign in. Copy an existing key from your project or select **Create API key**.
+2. In the repository root, copy `.env.example` to a new file named `.env` if you haven't created it yet.
+
+   **Windows PowerShell**
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+   **macOS or Linux**
+
+   ```sh
+   cp .env.example .env
+   ```
+
+3. Open `.env` in your editor. Replace `your_api_key_here` with your own key, keeping the variable name as shown below. Save the file and keep it local.
+
+   ```dotenv
+   GOOGLE_API_KEY=your_api_key_here
+   ```
+
+The key enables live chat, suggested follow-ups, and recommendations. Campaign comparison, Metrics Statistics, and Time series can run without a key using the bundled database at `data/campaigns.db`.
+
+### Launch the app
 
 Launch the Streamlit app from the repository root.
 
