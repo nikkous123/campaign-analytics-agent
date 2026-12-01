@@ -132,7 +132,9 @@ The `check_period_spend` callback runs before the agent plans a query. It catche
 
 See the implementation in [agent.py](agent.py).
 
-## Try a conversation
+## Try the app yourself
+
+Start a new chat and try these two questions in order.
 
 1. Ask **“Which campaign has the most clicks?”** The expected answer is **New Year Promo**, with **27 clicks**.
 2. In the same chat, ask **“What’s the conversion rate for that campaign?”** The expected answer is **29.63%**, based on **8 conversions and 27 clicks**.
