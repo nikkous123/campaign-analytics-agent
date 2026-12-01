@@ -41,6 +41,12 @@ Add the remaining campaigns with **+**, then switch chart metrics to compare bud
 ![Campaign comparison demo](docs/demos/campaign-comparison.gif)
 
 
+#### Ask a question and explore follow-ups
+
+Type a question in the chat, then select a suggested follow-up under **Continue exploring**.
+
+![Campaign analytics chat and suggested follow-up demo](docs/demos/chat-follow-ups.gif)
+
 ### Tool demos
 
 Expand a panel below to watch the other demos.
