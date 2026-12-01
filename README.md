@@ -4,7 +4,7 @@
 
 Ask questions about advertising campaigns in plain English, compare campaign performance, and explore trends and forecasts in Streamlit. The project uses Google ADK, Gemini, and a bundled SQLite database with synthetic advertising data.
 
-**[Watch the four Streamlit tool demos](#tool-demos)**
+**[Watch the Streamlit demos](#streamlit-interface)** · [Run locally](#run-locally)
 
 ## What you can do
 
@@ -34,16 +34,15 @@ For example, the app can follow the links from Summer Sale to its ads and count 
 
 ## Streamlit interface
 
-#### Campaign comparison
+### Campaign comparison
 
-Add the remaining campaigns with **+**, then switch chart metrics to compare budget, total spend, views, clicks, conversions, conversion rate, and cost per conversion.
+Start with two campaigns, then use **+** to compare up to five. Switch chart metrics to compare budget, total spend, views, clicks, conversions, conversion rate, and cost per conversion.
 
 ![Campaign comparison demo](docs/demos/campaign-comparison.gif)
 
-
 ---
 
-#### Get campaign recommendations
+### Get campaign recommendations
 
 Open **Campaign analyses**, select **All campaigns → Conversion performance**, then click **Ask for recommendations** to see what the agent suggests investigating based on the recorded campaign data.
 
@@ -51,7 +50,7 @@ Open **Campaign analyses**, select **All campaigns → Conversion performance**,
 
 ---
 
-#### Ask a question and explore follow-ups
+### Ask a question and explore follow-ups
 
 Type a question in the chat, then select a suggested follow-up under **Continue exploring**.
 
