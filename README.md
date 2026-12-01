@@ -34,17 +34,16 @@ For example, the app can follow the links from Summer Sale to its ads and count 
 
 ## Streamlit interface
 
-![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
-
-### Tool demos
-
 #### Campaign comparison
 
 Add the remaining campaigns with **+**, then switch chart metrics to compare budget, total spend, views, clicks, conversions, conversion rate, and cost per conversion.
 
 ![Campaign comparison demo](docs/demos/campaign-comparison.gif)
 
-**More demos.** Expand a panel below to watch Metrics Statistics, Time series and forecasting, or Campaign analyses.
+
+### Tool demos
+
+Expand a panel below to watch the other demos.
 
 <details>
 <summary>Metrics Statistics</summary>
@@ -72,6 +71,10 @@ Browse suggested questions, ask for a location-level test for Summer Sale, then 
 ![Campaign analyses demo](docs/demos/campaign-analysis.gif)
 
 </details>
+
+### Workspace overview
+
+![Streamlit workspace with a chat input and four campaign analytics tools](docs/screenshots/workspace.png)
 
 ## Run locally
 
