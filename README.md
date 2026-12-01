@@ -46,15 +46,6 @@ Add the remaining campaigns with **+**, then switch chart metrics to compare bud
 Expand a panel below to watch the other demos.
 
 <details>
-<summary>Metrics Statistics</summary>
-
-Open the metrics panel to review campaign KPIs.
-
-![Metrics Statistics demo](docs/demos/metrics-statistics.gif)
-
-</details>
-
-<details>
 <summary>Time series and forecasting</summary>
 
 Switch Summer Sale’s weekly chart from views to clicks, then explore model fits and forecasts for all campaigns.
@@ -69,6 +60,15 @@ Switch Summer Sale’s weekly chart from views to clicks, then explore model fit
 Browse suggested questions, ask for a location-level test for Summer Sale, then run an analysis of its ad formats.
 
 ![Campaign analyses demo](docs/demos/campaign-analysis.gif)
+
+</details>
+
+<details>
+<summary>Metrics Statistics</summary>
+
+Open the metrics panel to review campaign KPIs.
+
+![Metrics Statistics demo](docs/demos/metrics-statistics.gif)
 
 </details>
 
