@@ -34,7 +34,7 @@ For example, the app can follow the links from Summer Sale to its ads and count 
 
 ## Streamlit interface
 
-### Campaign comparison
+### Campaign comparison (Click '▶' to see a demo)
 
 Start with two campaigns, then use **+** to compare up to five. Switch chart metrics to compare budget, total spend, views, clicks, conversions, conversion rate, and cost per conversion.
 
@@ -42,7 +42,7 @@ Start with two campaigns, then use **+** to compare up to five. Switch chart met
 
 ---
 
-### Get campaign recommendations
+### Get campaign recommendations (Click '▶' to see a demo)
 
 Open **Campaign analyses**, select **All campaigns → Conversion performance**, then click **Ask for recommendations** to see what the agent suggests investigating based on the recorded campaign data.
 
@@ -50,7 +50,7 @@ Open **Campaign analyses**, select **All campaigns → Conversion performance**,
 
 ---
 
-### Ask a question and explore follow-ups
+### Ask a question and explore follow-ups (Click '▶' to see a demo)
 
 Type a question in the chat, then select a suggested follow-up under **Continue exploring**.
 
@@ -64,6 +64,7 @@ Expand a panel below to watch the other demos.
 <summary>Time series and forecasting</summary>
 
 Switch Summer Sale’s weekly chart from views to clicks, then explore model fits and forecasts for all campaigns.
+(Click '▶' to see a demo)
 
 ![Time series and forecasting demo](docs/demos/time-series.gif)
 
@@ -73,6 +74,7 @@ Switch Summer Sale’s weekly chart from views to clicks, then explore model fit
 <summary>Campaign analyses</summary>
 
 Browse suggested questions, ask for a location-level test for Summer Sale, then run an analysis of its ad formats.
+(Click '▶' to see a demo)
 
 ![Campaign analyses demo](docs/demos/campaign-analysis.gif)
 
@@ -82,6 +84,7 @@ Browse suggested questions, ask for a location-level test for Summer Sale, then 
 <summary>Metrics Statistics</summary>
 
 Open the metrics panel to review campaign KPIs.
+(Click '▶' to see a demo)
 
 ![Metrics Statistics demo](docs/demos/metrics-statistics.gif)
 
